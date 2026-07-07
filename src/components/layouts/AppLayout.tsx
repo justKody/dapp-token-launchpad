@@ -1,7 +1,7 @@
 import { NavLink, Outlet } from "react-router";
 import { useWallet } from "@solana/wallet-adapter-react";
 import { WalletMultiButton } from "@solana/wallet-adapter-react-ui";
-import SolanaWalletProvider from "./SolanaWalletProvider";
+import SolanaWalletProvider from "../provider/SolanaWalletProvider";
 
 const navLinkClass = ({ isActive }: { isActive: boolean }) =>
   isActive ? "text-foreground" : "text-muted-foreground hover:text-foreground";

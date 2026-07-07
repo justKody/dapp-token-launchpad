@@ -1,6 +1,6 @@
 import type { RouteObject } from "react-router";
-import AppLayout from "./components/AppLayout";
-import RequireWallet from "./components/RequireWallet";
+import AppLayout from "./components/layouts/AppLayout";
+import RequireWallet from "./components/layouts/RequireWallet";
 import CreateTokenPage from "./pages/CreateTokenPage";
 import DashboardPage from "./pages/DashboardPage";
 import HomePage from "./pages/home/HomePage";

@@ -32,3 +32,4 @@ export function formatSol(lamports: number, maxDecimals = 9): string {
 export function formatLamports(lamports: number): string {
   return lamports.toLocaleString();
 }
+  
