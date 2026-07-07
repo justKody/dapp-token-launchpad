@@ -4,5 +4,5 @@ export default function DashboardPage() {
       <h1>Dashboard</h1>
       <p>View and manage your deployed tokens from this dashboard.</p>
     </section>
-  )
+  );
 }

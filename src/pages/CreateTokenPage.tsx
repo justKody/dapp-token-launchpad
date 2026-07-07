@@ -7,5 +7,5 @@ export default function CreateTokenPage() {
         logo. Token creation will be available here.
       </p>
     </section>
-  )
+  );
 }

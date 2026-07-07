@@ -8,5 +8,5 @@ export default function HomePage() {
         in minutes.
       </p>
     </section>
-  )
+  );
 }

@@ -1,17 +1,17 @@
-import { BrowserRouter, useRoutes } from 'react-router'
-import { appRoutes } from './appRoutes'
-import { TooltipProvider } from './components/ui/tooltip'
+import { BrowserRouter, useRoutes } from "react-router";
+import { appRoutes } from "./appRoutes";
+import { TooltipProvider } from "./components/ui/tooltip";
 
 function AppRoutes() {
-  return useRoutes(appRoutes)
+  return useRoutes(appRoutes);
 }
 
 export default function App() {
   return (
     <TooltipProvider>
-    <BrowserRouter>
-      <AppRoutes />
-    </BrowserRouter>
+      <BrowserRouter>
+        <AppRoutes />
+      </BrowserRouter>
     </TooltipProvider>
-  )
+  );
 }
