@@ -1,8 +1,9 @@
 import type { RouteObject } from "react-router";
 import AppLayout from "./components/AppLayout";
+import RequireWallet from "./components/RequireWallet";
 import CreateTokenPage from "./pages/CreateTokenPage";
 import DashboardPage from "./pages/DashboardPage";
-import HomePage from "./pages/HomePage";
+import HomePage from "./pages/home/HomePage";
 import NotFoundPage from "./pages/NotFoundPage";
 
 export const appRoutes: RouteObject[] = [
@@ -12,7 +13,14 @@ export const appRoutes: RouteObject[] = [
     children: [
       { index: true, element: <HomePage /> },
       { path: "create", element: <CreateTokenPage /> },
-      { path: "dashboard", element: <DashboardPage /> },
+      {
+        path: "dashboard",
+        element: (
+          <RequireWallet>
+            <DashboardPage />
+          </RequireWallet>
+        ),
+      },
     ],
   },
   { path: "*", element: <NotFoundPage /> },
