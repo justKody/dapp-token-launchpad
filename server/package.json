@@ -11,9 +11,11 @@
   "dependencies": {
     "@apollo/server": "^4",
     "@graphql-tools/schema": "^10",
+    "@prisma/client": "^7.8.0",
     "cors": "^2.8.6",
     "express": "^4",
-    "graphql": "^16"
+    "graphql": "^16",
+    "prisma": "^7.8.0"
   },
   "devDependencies": {
     "@types/bun": "latest",
